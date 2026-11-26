@@ -1,0 +1,32 @@
+{
+  "seed": 42,
+  "quick_run": false,
+  "epochs": 30,
+  "val_every": 3,
+  "roi_voxels": [
+    96,
+    96,
+    64
+  ],
+  "spacing_mm": [
+    1.5,
+    1.5,
+    2.0
+  ],
+  "hu_window": [
+    -100,
+    250
+  ],
+  "patches_per_scan": 2,
+  "window_batch": 2,
+  "learning_rate": 0.001,
+  "surface_tolerance_mm": 3.0,
+  "python": "3.13.16",
+  "torch": "2.14.1+cu130",
+  "monai": "1.5.2",
+  "nibabel": "5.3.2",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "cuda": "13.0",
+  "gpu": "Tesla T4"
+}
